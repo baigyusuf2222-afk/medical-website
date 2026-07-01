@@ -1,0 +1,364 @@
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f5f9ff;
+  color:#333;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 50px;
+  background:white;
+}
+
+.hero{
+  height:80vh;
+  background:#0b6efd;
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:50px;
+}
+
+.hero h1{
+  font-size:60px;
+}
+
+button{
+  width:180px;
+  padding:15px;
+  border:none;
+  border-radius:25px;
+}
+
+section{
+  padding:50px;
+}
+
+h2{
+  text-align:center;
+  color:#0b6efd;
+}
+
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+.doctor-img{
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  border-radius:50%;
+}
+.doctor-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.doctor-card{
+  background:white;
+  width:250px;
+  padding:25px;
+  text-align:center;
+  border-radius:20px;
+  box-shadow:0 5px 15px #ddd;
+}
+
+.doctor-img{
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  border-radius:50%;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:white;
+}
+
+nav h2{
+  color:#0b6efd;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#333;
+  font-weight:bold;
+}
+.hero{
+  height:80vh;
+  background:
+  linear-gradient(
+    rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)
+  ),
+  url("./assets/hero.png");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  padding:50px;
+  color:white;
+}
+
+.hero-text{
+  max-width:600px;
+}
+
+.hero h1{
+  font-size:45px;
+  margin:0 0 15px;
+}
+.hero-text{
+  background:rgba(0,0,0,0.35);
+  padding:25px 40px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.hero p{
+  font-size:22px;
+}
+
+button{
+  background:white;
+  color:#0b6efd;
+  padding:15px 30px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+}
+.service-container{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.service-card{
+  background:white;
+  width:220px;
+  padding:30px;
+  text-align:center;
+  border-radius:20px;
+  box-shadow:0 5px 15px #ddd;
+  transition:0.3s;
+}
+
+.service-card:hover{
+  transform:translateY(-10px);
+}
+
+.service-card h3{
+  color:#0b6efd;
+}
+footer{
+  background:#0b6efd;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+
+footer h2{
+  color:white;
+}
+@media (max-width: 768px){
+
+  nav{
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+  }
+
+  .nav-links{
+    flex-direction:column;
+    text-align:center;
+    gap:10px;
+  }
+
+
+  .hero{
+    height:70vh;
+    padding:20px;
+  }
+
+  .hero h1{
+    font-size:35px;
+  }
+
+  .hero p{
+    font-size:18px;
+  }
+
+
+  .service-container{
+    flex-direction:column;
+    align-items:center;
+  }
+
+
+  .doctor-container{
+    flex-direction:column;
+    align-items:center;
+  }
+
+
+  section{
+    padding:30px 15px;
+  }
+
+
+.contact{
+  text-align:center;
+  padding:50px;
+}
+
+.contact input,
+.contact textarea{
+  display:block;
+  width:300px;
+  margin:15px auto;
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  font-size:16px;
+}
+
+.contact textarea{
+  height:100px;
+}
+
+.contact button{
+  background:#0b6efd;
+  color:white;
+  cursor:pointer;
+}}
+.contact{
+  padding:70px 20px;
+  text-align:center;
+  background:#f5f9ff;
+}
+
+.contact h2{
+  font-size:40px;
+  margin-bottom:30px;
+}
+
+.contact-form{
+  background:white;
+  max-width:500px;
+  margin:auto;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea{
+
+  width:100%;
+  padding:15px;
+  margin:12px 0;
+
+  border:1px solid #ddd;
+  border-radius:12px;
+
+  font-size:16px;
+  box-sizing:border-box;
+}
+
+
+.contact-form textarea{
+  height:120px;
+  resize:none;
+}
+
+
+.contact-form button{
+
+  width:100%;
+  background:#0b6efd;
+  color:white;
+
+  padding:15px;
+  border:none;
+  border-radius:30px;
+
+  font-size:18px;
+  cursor:pointer;
+
+}
+
+
+.contact-form button:hover{
+  background:#084db5;
+}
+
+
+.success{
+  color:green;
+  margin-top:20px;
+}
+/* Hamburger */
+.menu-icon{
+  display:none;
+  font-size:30px;
+  cursor:pointer;
+}
+
+
+/* Mobile */
+@media(max-width:768px){
+
+  nav{
+    flex-direction:row;
+    justify-content:space-between;
+  }
+
+
+  .menu-icon{
+    display:block;
+  }
+
+
+  .nav-links{
+
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    top:75px;
+    right:20px;
+
+    background:white;
+    padding:20px;
+    border-radius:15px;
+
+    box-shadow:0 5px 20px #ccc;
+  }
+
+
+  .nav-links.active{
+    display:flex;
+  }
+
+
+  .nav-links a{
+    margin:10px;
+  }
+
+}
